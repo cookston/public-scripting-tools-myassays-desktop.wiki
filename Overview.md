@@ -1,6 +1,14 @@
 ## Description
 Current solution allows to create, develop and debug scripts within Visual Studio in preparation for their use within a MyAssays Desktop protocol. The script developer can use the convenience of VS to create the script, debug it using VS and manually insert their script into the MyAssays Desktop protocol using MyAssays Analysis when completed.
 
+## Quick start
+Current project contains simple console project and core project where all initial source code defined. Developer can simple build solution and start console app with standard VS debugger. All required NuGet references should be automatically restored with first launch. If all restored/built successfully, console with next output will be shown:
+```
+Hello world
+Script execution complete. Press any key to exit.
+```
+Current status indicates that test protocol calculated successfully with test script code.
+
 ## Starting point
 Current solution already have all required references added and source code ready to work. Developer can use `Script.cs` file to change script content. It's important to not change any code outside of this class to be sure that whole solution have functionality similar to original MyAssays Analysis engine.
 Code from ExecuteScript() method can be simple paste to `Code` section at `Script` report element. 
