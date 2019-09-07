@@ -17,8 +17,8 @@ The solution contains all required references and scaffolding code to build a sc
 
 The code contained in the **ExecuteScript()** method can be used in a MyAssays Desktop script.  Simply copy and paste the Code to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A)
 
-## Change test protocol
-Test default test protocol is ELISA (96 well). Any new protocol can be added to `Protocols` directory as Content with `Copy always` build action. Also, change `ProtocolFilePath` constant value at `Script.cs` file to the one that should be use 
+## Test protocol
+The default test protocol is ELISA (96 well) - this is stored within the Protocols folder of the MyAssays.Script.TestBed.Core.csproj. Any new protocol can be added to `Protocols` directory as Content with `Copy always` build action. Also, change `ProtocolFilePath` constant value at `Script.cs` file to the one that should be use.  Alternatively an absolute file path can be specified.
 
 ## Namespaces and References
 To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within `MyAssays Analysis`. See https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A for more details.
