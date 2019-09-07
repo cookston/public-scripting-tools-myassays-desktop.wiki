@@ -7,17 +7,23 @@ The MyAssays.Script.TestBed solution contains is a simple console project (MyAss
 Hello world
 Script execution complete. Press any key to exit.
 ```
-Current status indicates that the test protocol calculated successfully with test script code.
+This status indicates that the script code was successfully executed with the specified protocol.
+
+Refer to **Script.cs** to see the script that was executed. From here it can be seen that the **ExecuteScript** method contains the script under development.  **ProtocolFilePath** specifies the MyAssays Desktop protocol file with which the script will be executed.
+
 
 ## Starting point
-The current solution already have all required references added and source code ready to work. Developer can use `Script.cs` file to develop the script content. It's important to not change any code outside of this class to be sure that whole solution has functionality similar to the original MyAssays Analysis engine.
-Code from ExecuteScript() method can be simple paste to `Code` section at `Script` report element. 
+The solution contains all required references and scaffolding code to build a script.  The script developer can use `Script.cs` file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
 
-## Add new test protocol
-Currently, only one test protocol added to the current solution (ELISA (96 well)). Any new protocol can be added to `Protocols` directory as Content with `Copy always` build action. Also, change `ProtocolFilePath` constant value at `Script.cs` file to the one that should be use 
+The code contained in the **ExecuteScript()** method can be used in a MyAssays Desktop script.  Simply copy and paste the Code to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A)
+
+## Change test protocol
+Test default test protocol is ELISA (96 well). Any new protocol can be added to `Protocols` directory as Content with `Copy always` build action. Also, change `ProtocolFilePath` constant value at `Script.cs` file to the one that should be use 
 
 ## Namespaces and References
-If the developer would like to use any additional namespaces or references, they can be added to MyAssays.Script.TestBed project and use as usual with VS. However, they should be manually added to related sections in `Script` report element to make code valid within `MyAssays Analysis`. Default next namespaces with their references added to `Script` engine:
+To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within `MyAssays Analysis`. See https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A for more details.
+
+Default next namespaces with their references added to `Script` engine:
 ```
 System
 System.Linq
