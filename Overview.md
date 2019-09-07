@@ -1,6 +1,19 @@
 ## Description
 The MyAssays.Script.TestBed solution facilitates the creation, development and debugging of MyAssays Desktop scripts with Visual Studio in preparation for their integration within a MyAssays Desktop protocol. With this solution a script developer can use the convenience of VS to create the script and debug it using the many capabilities of VS.  When the script is working as expected, the script code can be manually copied and pasted to the MyAssays Desktop protocol using MyAssays Analysis' Code Editor.
 
+## Requirements
+Visual Studio 2017/2019 (not yet tested on earlier versions)
+.NET 4.7.2 installed
+
+## Setup Additional Package Source
+In Visual Studio add the additional package source:
+https://myassays.pkgs.visualstudio.com/_packaging/MyAssays.Common/nuget/v3/index.json
+
+In VS2019 this is performed using: **Tools | NuGet Package Manager | Package Manager Settings | Package Sources**
+and then add 
+**https://myassays.pkgs.visualstudio.com/_packaging/MyAssays.Common/nuget/v3/index.json**
+
+
 ## Quick Start
 The MyAssays.Script.TestBed solution contains is a simple console project (MyAssays.Script.TestBed.csproj) and core class-library project (MyAssays.Script.TestBed.Core.csproj). Build the solution and start the console app with standard VS debugger. All required NuGet references should be automatically restored with the first launch. If all restored/built successfully, console with next output will be shown:
 ```
