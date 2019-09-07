@@ -12,10 +12,10 @@ This status indicates that the script code was successfully executed with the sp
 Refer to **Script.cs** to see the script that was executed. From here it can be seen that the **ExecuteScript** method contains the script under development.  **ProtocolFilePath** specifies the MyAssays Desktop protocol file with which the script will be executed.
 
 
-## Starting point
+## Solution Summary
 The solution contains all required references and scaffolding code to build a script.  The script developer can use **Script.cs** file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
 
-The code contained in the **ExecuteScript()** method can be used in a MyAssays Desktop script.  Simply copy and paste the Code to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A)
+To integrate your completed script into a MyAssays Desktop protocol, simply copy and paste the script code contained within the **ExecuteScript()** to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A)
 
 ## Test protocol
 The default test protocol is ELISA (96 well) - this is stored within the Protocols folder of the MyAssays.Script.TestBed.Core.csproj. Any new protocol can be added to **Protocols** directory as Content with **Copy always** build action. Also, change **ProtocolFilePath** constant value at **Script.cs** file to the one that should be use.  Alternatively an absolute file path can be specified.
