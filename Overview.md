@@ -2,7 +2,7 @@
 The MyAssays.Script.TestBed solution facilitates the creation, development and debugging of MyAssays Desktop scripts with Visual Studio in preparation for their integration within a MyAssays Desktop protocol. With this solution a script developer can use the convenience of VS to create the script and debug it using the many capabilities of VS.  When the script is working as expected, the script code can be manually copied and pasted to the MyAssays Desktop protocol using MyAssays Analysis' Code Editor.
 
 ## Requirements
-* Visual Studio 2017/2019 (not yet tested on earlier versions)
+* Visual Studio 2017/2019 (not verified on earlier versions)
 * .NET 4.7.2 installed
 
 ## Setup Additional Package Source
