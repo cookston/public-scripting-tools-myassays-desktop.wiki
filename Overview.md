@@ -23,7 +23,7 @@ The default test protocol is ELISA (96 well) - this is stored within the Protoco
 ## Namespaces and References
 To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within the MyAssays Analysis application. See https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A for more details.
 
-Default next namespaces with their references added to `Script` engine:
+Default next namespaces with their references added to **Script** engine:
 ```
 System
 System.Linq
