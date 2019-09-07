@@ -13,15 +13,15 @@ Refer to **Script.cs** to see the script that was executed. From here it can be 
 
 
 ## Starting point
-The solution contains all required references and scaffolding code to build a script.  The script developer can use `Script.cs` file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
+The solution contains all required references and scaffolding code to build a script.  The script developer can use **Script.cs** file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
 
 The code contained in the **ExecuteScript()** method can be used in a MyAssays Desktop script.  Simply copy and paste the Code to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A)
 
 ## Test protocol
-The default test protocol is ELISA (96 well) - this is stored within the Protocols folder of the MyAssays.Script.TestBed.Core.csproj. Any new protocol can be added to `Protocols` directory as Content with `Copy always` build action. Also, change `ProtocolFilePath` constant value at `Script.cs` file to the one that should be use.  Alternatively an absolute file path can be specified.
+The default test protocol is ELISA (96 well) - this is stored within the Protocols folder of the MyAssays.Script.TestBed.Core.csproj. Any new protocol can be added to **Protocols** directory as Content with **Copy always** build action. Also, change **ProtocolFilePath** constant value at **Script.cs** file to the one that should be use.  Alternatively an absolute file path can be specified.
 
 ## Namespaces and References
-To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within `MyAssays Analysis`. See https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A for more details.
+To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within the MyAssays Analysis application. See https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A for more details.
 
 Default next namespaces with their references added to `Script` engine:
 ```
