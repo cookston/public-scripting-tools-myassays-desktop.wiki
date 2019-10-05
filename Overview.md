@@ -18,6 +18,7 @@ and then add
 The MyAssays.Script.TestBed solution contains two executable projects - these are the test client applications:
 - MyAssays.Script.TestBed.ConsoleOut.csproj
 - MyAssays.Script.TestBed.ReportOut.csproj
+
 In addition a core class-library project (MyAssays.Script.TestBed.Core.csproj) provides the core implementation.
 The solution contains a solution folder named **Script** this contains the **Protocols** sub-folder (which contains protocols associated with the script in development) and the **Script.cs** file.
 The **Script.cs** file is the place to enter your script under development.  This file is shared between the two executable projects (ConsoleOut and ReportOut) to make it easy to switch between test client applications.
