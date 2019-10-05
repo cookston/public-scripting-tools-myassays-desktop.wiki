@@ -15,7 +15,19 @@ and then add
 
 
 ## Quick Start
-The MyAssays.Script.TestBed solution contains is a simple console project (MyAssays.Script.TestBed.csproj) and core class-library project (MyAssays.Script.TestBed.Core.csproj). Build the solution and start the console app with standard VS debugger. All required NuGet references should be automatically restored with the first launch. If all restored/built successfully, console with next output will be shown:
+The MyAssays.Script.TestBed solution contains two executable projects - these are the test client applications:
+- MyAssays.Script.TestBed.ConsoleOut.csproj
+- MyAssays.Script.TestBed.ReportOut.csproj
+In addition a core class-library project (MyAssays.Script.TestBed.Core.csproj) provides the core implementation.
+The solution contains a solution folder named **Script** this contains the **Protocols** sub-folder (which contains protocols associated with the script in development) and the **Script.cs** file.
+The **Script.cs** file is the place to enter your script under development.  This file is shared between the two executable projects (ConsoleOut and ReportOut) to make it easy to switch between test client applications.
+
+Both ConsoleOut and ReportOut will execute the script code (as defined in **Script.cs**).  ConsoleOut will output the results to the console, whereas **ReportOut** will output the results to a rendered report file (such as XLSX/DOCX/PDF or XML).
+
+To get started set the start-up project as ConsoleOut.
+The solution is structured so that 
+
+Build the solution and start the console app with standard VS debugger. All required NuGet references should be automatically restored with the first launch. If all restored/built successfully, console with next output will be shown:
 ```
 Hello world
 Script execution complete. Press any key to exit.
