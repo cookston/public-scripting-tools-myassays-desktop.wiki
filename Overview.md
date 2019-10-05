@@ -13,21 +13,29 @@ In VS2019 this is performed using: **Tools | NuGet Package Manager | Package Man
 and then add 
 **https://myassays.pkgs.visualstudio.com/_packaging/MyAssays.Common/nuget/v3/index.json**
 
+## Solution Summary
+The solution contains all required references and scaffolding code to build a script.  The script developer can use **Script.cs** file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
 
-## Quick Start
+To integrate your completed script into a MyAssays Desktop protocol, simply copy and paste the script code contained within the **ExecuteScript()** to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/ETMFfwqrO2ZMmyZBDB4qONIBHN6KvtZbpO3y_-xYrdr-Vg?e=6lRLsV)
+
 The MyAssays.Script.TestBed solution contains two executable projects - these are the test client applications:
 - MyAssays.Script.TestBed.ConsoleOut.csproj
 - MyAssays.Script.TestBed.ReportOut.csproj
 
+Both **ConsoleOut** and **ReportOut** will execute the script code (as defined in **Script.cs**).  
+
+**ConsoleOut** will output the output of the script to the console, whereas **ReportOut** will output the results to a rendered report file (such as XML or XLSX).  **ConsoleOut** is useful to get started and to test the basics, if you are not outputting to the MyAssays Desktop report then **ConsoleOut** should be sufficient.  
+
+If you are building a script that outputs to the MyAssays Desktop report then use **ReportOut**.  This will create the complete report including the output of your script code and then render the report to a target output (such as XML or XLSX)
+
 In addition a core class-library project (MyAssays.Script.TestBed.Core.csproj) provides the core implementation.
 The solution contains a solution folder named **Script** this contains the **Protocols** sub-folder (which contains protocols associated with the script in development) and the **Script.cs** file.
+
 The **Script.cs** file is the place to enter your script under development.  This file is shared between the two executable projects (ConsoleOut and ReportOut) to make it easy to switch between test client applications.
 
-Both ConsoleOut and ReportOut will execute the script code (as defined in **Script.cs**).  ConsoleOut will output the results to the console, whereas **ReportOut** will output the results to a rendered report file (such as XLSX/DOCX/PDF or XML).
 
-To get started set the start-up project as ConsoleOut.
-The solution is structured so that 
-
+## Quick Start
+To get started set the start-up project as **ConsoleOut**.  
 Build the solution and start the console app with standard VS debugger. All required NuGet references should be automatically restored with the first launch. If all restored/built successfully, console with next output will be shown:
 ```
 Hello world
@@ -35,13 +43,9 @@ Script execution complete. Press any key to exit.
 ```
 This status indicates that the script code was successfully executed with the specified protocol.
 
-Refer to **Script.cs** to see the script that was executed. From here it can be seen that the **ExecuteScript** method contains the script under development.  **ProtocolFilePath** specifies the MyAssays Desktop protocol file with which the script will be executed.
+Refer to **Script.cs** to see the script that was executed. From here it can be seen that the **ExecuteScript** method contains the script under development.  
 
 
-## Solution Summary
-The solution contains all required references and scaffolding code to build a script.  The script developer can use **Script.cs** file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
-
-To integrate your completed script into a MyAssays Desktop protocol, simply copy and paste the script code contained within the **ExecuteScript()** to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/ETMFfwqrO2ZMmyZBDB4qONIBHN6KvtZbpO3y_-xYrdr-Vg?e=6lRLsV)
 
 ## Test protocol
 The default test protocol is ELISA (96 well) - this is stored within the Protocols folder of the MyAssays.Script.TestBed.Core.csproj. Any new protocol can be added to **Protocols** directory as Content with **Copy always** build action. Also, change **ProtocolFilePath** constant value at **Script.cs** file to the one that should be use.  Alternatively an absolute file path can be specified.
