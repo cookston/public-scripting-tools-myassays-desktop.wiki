@@ -13,10 +13,14 @@ In VS2019 this is performed using: **Tools | NuGet Package Manager | Package Man
 and then add 
 **https://myassays.pkgs.visualstudio.com/_packaging/MyAssays.Common/nuget/v3/index.json**
 
-## Solution Summary
-The solution contains all required references and scaffolding code to build a script.  The script developer can use **Script.cs** file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
+## Working with the Solution 
+The solution contains all required references and scaffolding code to build a script.  
 
-To integrate your completed script into a MyAssays Desktop protocol, simply copy and paste the script code contained within the **ExecuteScript()** to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/ETMFfwqrO2ZMmyZBDB4qONIBHN6KvtZbpO3y_-xYrdr-Vg?e=6lRLsV)
+The script developer can use the **Script.cs** file to develop the script content. It is important to **not change any code outside of this file**; this will ensure that whole solution has functionality similar to the original MyAssays Analysis engine.
+
+To integrate your completed script into a MyAssays Desktop protocol, simply copy and paste the script code contained within the **ExecuteScript()** method to the MyAssays Desktop Code Editor (see https://myassays-my.sharepoint.com/:w:/p/cook/ETMFfwqrO2ZMmyZBDB4qONIBHN6KvtZbpO3y_-xYrdr-Vg?e=6lRLsV)
+
+## Solution Summary
 
 The MyAssays.Script.TestBed solution contains two executable projects - these are the test client applications:
 - MyAssays.Script.TestBed.ConsoleOut.csproj
