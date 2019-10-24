@@ -57,7 +57,7 @@ To test the same script with **ReportOut** change the start-up project to **MyAs
 The default test protocol is ELISA (96 well) - this is stored within the Protocols folder of the Script solution folder. Further protocols can be added to **Protocols** directory as Content with **Copy always** build action. To execute the script with a different folder set the Also, change **ProtocolFilePath** constant value in the **Config.cs** of the associated client project.  Alternatively an absolute file path can be specified using **ProtocolFilePath**.
 
 ## Namespaces and References
-To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within the MyAssays Analysis application. See https://myassays-my.sharepoint.com/:w:/p/cook/EckX09FnwDFJoLhtGJCykckBpsRZDuzodteTINLUjV5u8Q?e=zEic4A for more details.
+To add any namespaces or references, and them to MyAssays.Script.TestBed project in the usual way. In addition these assemblies and namespaces should be defined within the Script element within the MyAssays Analysis application. See https://myassays-my.sharepoint.com/:w:/p/cook/ETMFfwqrO2ZMmyZBDB4qONIBHN6KvtZbpO3y_-xYrdr-Vg?e=6lRLsV for more details.
 
 Default next namespaces with their references added to **Script** engine:
 ```
