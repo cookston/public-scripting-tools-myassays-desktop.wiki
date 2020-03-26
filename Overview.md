@@ -39,6 +39,23 @@ The **Script.cs** file is the place to enter your script under development.  Thi
 
 Both **ConsoleOut** and **ReportOut** contain their own **Config.cs** file.  These files define how the client is configured.  For **ConsoleOut** this is simply the protocol file with which the script will be ran against (as appearing under the solution folder Script\Protocols).  For **ReportOut** a ScriptId is used to identify the location of where the output from the script will be inserted into the MyAssays Desktop report.  Also, the ReportOutType setting can be used to specify XML ReportOutExportType.Xml) or XLSX output (ReportOutExportType.Xlsx).  Set this to the type of output of interest.
 
+Note, any method should be implemented **inside** of the ExecuteScript method (rather than traditional separate methods).  This is important otherwise the script might not find the method.
+
+    public class Script : ScriptBase
+    {
+        public void ExecuteScript()
+        {
+            void Method1()
+            {
+            }
+
+            Method1()
+        }
+    }
+
+
+
+
 ## Quick Start
 To get started set the start-up project as **ConsoleOut**.  
 Build the solution and start the console app with standard VS debugger. All required NuGet references should be automatically restored with the first launch. If all restored/built successfully, console with next output will be shown:
